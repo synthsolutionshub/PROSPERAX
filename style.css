@@ -767,3 +767,16 @@ footer span { color:var(--orange) }
   .crumb { font-size:10px }
   .top-actions { gap:8px }
   }
+img.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+}
+
+img.avatar.small {
+  width: 30px;
+  height: 30px;
+}
