@@ -1,3 +1,4 @@
+const LOGO_URL = "https://raw.githubusercontent.com/synthsolutionshub/PROSPERAX/principal/ativos/logo-perfil.jpg";
 
 const sections=[
  {label:"VISÃO GERAL",items:[["home","⌂","Visão geral"],["mentoria","✦","MENTORIA IA HOT"]]},
@@ -441,7 +442,7 @@ function profile(){
  <div class="grid two-col">
   <div class="card">
    <div class="feed-meta">
-    <div class="avatar" style="width:55px;height:55px">AR</div>
+    <img src="${LOGO_URL}" alt="Prosperidade Cursos" class="avatar" style="width:55px;height:55px">
     <div>
      <b style="font-size:15px">Administrador de demonstração</b>
      <small> Membro desde dezembro de 2026</small>
